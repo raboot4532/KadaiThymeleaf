@@ -8,7 +8,7 @@
     <h1 th:text="#{content.title}"></h1>
     <h2 th:text="#{content.output}"></h2>
     <p　th:text="'入力された値は「' + ${val} + '」です。'"></p>
-    <p><a th:href="@{input?previous={aid}(aid=${val})}">入力画面へ戻る</a></p>
+    <p><a th:text="#{content.outputmessage}" th:href="@{input?previous={aid}(aid=${val})}"></a></p>
 
 </body>
 </html>
